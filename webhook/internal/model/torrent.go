@@ -4,10 +4,10 @@ import "github.com/unser-elefant/remnawave-go/internal/api/model"
 
 type ActionReport struct {
 	Blocked       bool    `json:"blocked"`
-	Ip            string  `json:"ip"`
-	BlockDuraion  float64 `json:"blockDuration"`
+	IP            string  `json:"ip"`
+	BlockDuration float64 `json:"blockDuration"`
 	WillUnblockAt string  `json:"willUnblockAt"`
-	UserId        string  `json:"userId"`
+	UserID        string  `json:"userId"`
 	ProcessedAt   string  `json:"processedAt"`
 }
 
