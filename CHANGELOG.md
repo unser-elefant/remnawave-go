@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.20.0](https://github.com/unser-elefant/remnawave-go/compare/v1.19.0...v1.20.0) (2026-12-29)
+
+
+### Features
+
+* add domain models and parsing logic for TorrentBlocker webhook ([608c5cf](https://github.com/unser-elefant/remnawave-go/commit/608c5cf58ef333f3b3ea900226993a33dc653ede))
+
 ## [1.19.0](https://github.com/unser-elefant/remnawave-go/compare/v1.18.0...v1.19.0) (2026-11-15)
 
 
